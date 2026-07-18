@@ -1,0 +1,76 @@
+# ================================================
+# VisionGuard AI — .gitignore
+# ================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+.env/
+
+# --- Environment Variables ---
+.env
+.env.local
+*.env
+
+# --- Database ---
+data/database/*.db
+data/database/*.sqlite3
+
+# --- Logs ---
+logs/*.log
+logs/*.zip
+
+# --- Screenshots ---
+screenshots/*.jpg
+screenshots/*.png
+screenshots/*.jpeg
+
+# --- AI Models (large files) ---
+ai_models/*.pt
+ai_models/*.onnx
+ai_models/*.tflite
+ai_models/*.pkl
+
+# --- PaddleOCR / PaddlePaddle cache ---
+~/.paddleocr/
+*.pdparams
+*.pdopt
+*.pdmodel
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Testing ---
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# --- Misc ---
+*.bak
+*.tmp
+*.temp
+node_modules/

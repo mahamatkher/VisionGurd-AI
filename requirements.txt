@@ -1,0 +1,37 @@
+# ==================================================
+# VisionGuard AI - Requirements
+# Optimized for Ryzen 3 / 8GB RAM / No GPU
+# ==================================================
+
+# --- Web Framework ---
+flask==3.0.3
+flask-cors==4.0.1
+
+# --- Computer Vision ---
+opencv-python==4.9.0.80
+Pillow==10.3.0
+
+# --- AI / Object Detection ---
+ultralytics==8.2.18          # YOLOv8 Nano (lightweight)
+
+# --- OCR ---
+paddlepaddle==2.6.1          # CPU-only PaddlePaddle
+paddleocr==2.7.3
+
+# --- Database ---
+# sqlite3 is built into Python — no install needed
+
+# --- Utilities ---
+numpy==1.26.4
+python-dotenv==1.0.1
+requests==2.31.0
+pydantic==2.7.1
+
+# --- Logging ---
+loguru==0.7.2
+
+# --- Development ---
+Werkzeug==3.0.3
+# --- YouTube Stream Support ---
+yt-dlp>=2024.1.0             # YouTube live stream extraction
+psutil>=5.9.0               # CPU/RAM monitoring for system metrics panel
